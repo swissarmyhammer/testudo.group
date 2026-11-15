@@ -1,4 +1,4 @@
-<?xml version="1.0" encoding="utf-8"?>
+<?xml version="1.0" encoding="utf-8" standalone="yes"?>
 <!--
   The Sparkle update feed of OpenTestudo: https://testudo.group/appcast.xml
   The release ("Scripts/xcodebuild-app.sh notarize", which
@@ -7,11 +7,19 @@
   /downloads, its length and its EdDSA signature (sparkle:edSignature). Do not
   add items by hand.
 -->
-<rss version="2.0" xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/">
-  <channel>
-    <title>OpenTestudo</title>
-    <link>https://testudo.group/appcast.xml</link>
-    <description>Updates of OpenTestudo.</description>
-    <language>en</language>
-  </channel>
+<rss xmlns:sparkle="http://www.andymatuschak.org/xml-namespaces/sparkle" xmlns:dc="http://purl.org/dc/elements/1.1/" version="2.0">
+    <channel>
+        <title>OpenTestudo</title>
+        <link>https://testudo.group/appcast.xml</link>
+        <description>Updates of OpenTestudo.</description>
+        <language>en</language>
+        <item>
+            <title>OpenTestudo 0.1.0</title>
+            <pubDate>Sun, 15 Nov 2026 00:26:18 +0000</pubDate>
+            <sparkle:version>758</sparkle:version>
+            <sparkle:shortVersionString>0.1.0</sparkle:shortVersionString>
+            <sparkle:minimumSystemVersion>27.0</sparkle:minimumSystemVersion>
+            <enclosure length="48067148" url="https://testudo.group/downloads/OpenTestudo-0.1.0-758.zip" sparkle:edSignature="aNL/SUAHLKjse039n/rzG5qM26KdvpSdk81OngQZdUs3DHeOJC3F5UZDzbuh9AkGBnz00b54AEiJ5MqTHzYRDg==" type="application/octet-stream"/>
+        </item>
+    </channel>
 </rss>
